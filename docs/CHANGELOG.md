@@ -6,6 +6,14 @@ Newest first. "Unreleased" means changed locally but not yet published.
 
 Nothing yet.
 
+## 2026-12-28, fifth update
+
+- Added a "Partners" menu with Agencies, Organizations and Corporate Members (C-23, first part). Menu items are closer together on laptops, and "Join Us!" no longer wraps onto two lines.
+- Corporate Members shows two cards to a row on phones, and long email addresses break after the @ (C-24, first part).
+- Homepage sections have buttons to About, Roadmap, the team and Network (C-18).
+- Pictures that enlarge can be opened with a keyboard (C-33).
+- Heading levels are in order, and every page marks its main content for screen readers (C-34).
+
 ## 2026-12-28, fourth update
 
 - Pages load much less data. Pictures were shrunk, lower ones load only when needed, and articles on Network use small copies that open at full size (C-12).

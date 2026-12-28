@@ -90,8 +90,8 @@
       }
     }
 
-    h1,
-    h4 {
+    .hero-section h1,
+    .hero-section .h4 {
       text-shadow: 0 0 5px rgba(255, 255, 255, 0.493);
     }
 
@@ -147,6 +147,8 @@
   <!-- Navbar container -->
   <div id="navbar-container"></div>
 
+  <main>
+
   <!-- Hero Section -->
   <section class="hero-section d-flex align-items-center justify-content-center text-center position-relative">
     <canvas id="hero-canvas"></canvas>
@@ -158,7 +160,7 @@
         </span>
         <span class="fw-bold" style="font-size: 3.7rem;">Human Potential</span>
       </h1>
-      <h4>Leveraging AI and Robotics Technologies</h4>
+      <p class="h4">Leveraging AI and Robotics Technologies</p>
       <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
         <a class="btn btn-lg btn-custom-red" href="https://forms.gle/VTt6gK3Tys9aGgAb7">Join APARA</a>
         <a class="btn btn-lg btn-outline-light" href="activities.html">See our activities</a>
@@ -262,7 +264,7 @@
         <div class="col-md-4 mb-4">
           <img src="assets/home/securing-commitment.jpg" loading="lazy" alt="Securing Commitment" class="mb-3 img-fluid"
             style="max-height: 180px;">
-          <h4 class="mb-2">Securing Commitment</h4>
+          <h2 class="h4 mb-2">Securing Commitment</h2>
           <p class="text-muted">Fear of Job Displacement by Robots<br>Use of Robotics to Augment Human Potential</p>
         </div>
 
@@ -270,7 +272,7 @@
         <div class="col-md-4 mb-4">
           <img src="assets/home/struggling-with.jpg" loading="lazy" alt="Identifying Tech" class="mb-3 img-fluid"
             style="max-height: 180px;">
-          <h4 class="mb-2">Struggling With</h4>
+          <h2 class="h4 mb-2">Struggling With</h2>
           <p class="text-muted">Identifying and Deploying Effective Technology<br>Connected with a Network of Technology
             Enablers</p>
         </div>
@@ -279,10 +281,13 @@
         <div class="col-md-4 mb-4">
           <img src="assets/home/stressing-over.jpg" loading="lazy" alt="Business Transformation" class="mb-3 img-fluid"
             style="max-height: 180px;">
-          <h4 class="mb-2">Stressing Over</h4>
+          <h2 class="h4 mb-2">Stressing Over</h2>
           <p class="text-muted">Long, Protracted Process of Business Transformation<br>Enjoy the Experience of
             Transformation Journey</p>
         </div>
+      </div>
+      <div class="text-center mt-2">
+        <a class="btn btn-outline-dark" href="about.html">About APARA</a>
       </div>
     </div>
   </section>
@@ -306,7 +311,7 @@
         <!-- Pillar 1 -->
         <div class="col-md-4">
           <img src="assets/home/network.svg" loading="lazy" alt="Digital Community" class="mb-3 img-fluid" style="max-height: 80px;">
-          <h5>Developing Digital Community</h5>
+          <h3 class="h5">Developing Digital Community</h3>
           <p>Digital communities form the basic platform for our members' interaction and peer-to-peer learning.</p>
         </div>
 
@@ -314,38 +319,41 @@
         <div class="col-md-4">
           <img src="assets/home/360 degrees.svg" loading="lazy" alt="Global Use Cases" class="mb-3 img-fluid"
             style="max-height: 80px;">
-          <h5>Connecting w/ Global Use Cases</h5>
+          <h3 class="h5">Connecting w/ Global Use Cases</h3>
           <p>Monitoring global trends in the adoption of technologies to facilitate human-machine collaboration.</p>
         </div>
 
         <!-- Pillar 3 -->
         <div class="col-md-4">
           <img src="assets/home/eye.svg" loading="lazy" alt="Future of Work" class="mb-3 img-fluid" style="max-height: 80px;">
-          <h5>Preparing the Future of Work</h5>
+          <h3 class="h5">Preparing the Future of Work</h3>
           <p>Reviewing work process, skills, and environment to facilitate use of augmented technologies.</p>
         </div>
 
         <!-- Pillar 4 -->
         <div class="col-md-4">
           <img src="assets/home/tablet.svg" loading="lazy" alt="Piloting Tech" class="mb-3 img-fluid" style="max-height: 80px;">
-          <h5>Piloting Proven Technologies</h5>
+          <h3 class="h5">Piloting Proven Technologies</h3>
           <p>Engaging on programs and projects to build MVP (Minimum Viable Product).</p>
         </div>
 
         <!-- Pillar 5 -->
         <div class="col-md-4">
           <img src="assets/home/heart rate.svg" loading="lazy" alt="Improving Life" class="mb-3 img-fluid" style="max-height: 80px;">
-          <h5>Improving the Quality of Life</h5>
+          <h3 class="h5">Improving the Quality of Life</h3>
           <p>Sharing proven methodology and best practices for adoption in the transformation journey.</p>
         </div>
 
         <!-- Pillar 6 -->
         <div class="col-md-4">
           <img src="assets/home/head.svg" loading="lazy" alt="Maximizing Potential" class="mb-3 img-fluid" style="max-height: 80px;">
-          <h5>Maximizing Human Potential</h5>
+          <h3 class="h5">Maximizing Human Potential</h3>
           <p>Upskilling digital competency and human-machine collaboration skills to outperform current individual
             expectations.</p>
         </div>
+      </div>
+      <div class="text-center mt-4">
+        <a class="btn btn-outline-dark" href="roadmap.html">See our roadmap</a>
       </div>
     </div>
   </section>
@@ -372,6 +380,9 @@
             </footer>
           </blockquote>
         </div>
+      </div>
+      <div class="text-center mt-4">
+        <a class="btn btn-outline-light" href="about.html#team">Meet our team</a>
       </div>
     </div>
   </section>
@@ -490,8 +501,13 @@
         </div>
 
       </div>
+      <div class="text-center mt-4">
+        <a class="btn btn-outline-dark" href="network.html">See our network</a>
+      </div>
     </div>
   </section>
+
+  </main>
 
   <!-- Footer container -->
   <div id="footer-container"></div>

@@ -36,6 +36,8 @@
     <!-- Navbar container -->
     <div id="navbar-container"></div>
 
+  <main>
+
     <!-- Hero Section -->
     <section class="position-relative overflow-hidden" style="height: 30vh;">
         <!-- Background Image -->
@@ -123,10 +125,10 @@
     <!-- Centered Banner Image -->
     <section class="py-5 text-center bg-white">
         <div class="container">
-            <img src="assets/activities/apara-membership-p-1600.jpeg" loading="lazy" alt="APARA membership exclusive benefits: networking communities, leader board, referral, credibility, case studies, micro credentials, industry connects and exposure" class="card-img-top img-fluid gallery-thumb" style="max-width: 1300px;" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/activities/apara-membership-p-1600.jpeg">
+            <img src="assets/activities/apara-membership-p-1600.jpeg" loading="lazy" alt="APARA membership exclusive benefits: networking communities, leader board, referral, credibility, case studies, micro credentials, industry connects and exposure" class="card-img-top img-fluid gallery-thumb" role="button" tabindex="0" aria-haspopup="dialog" style="max-width: 1300px;" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/activities/apara-membership-p-1600.jpeg">
         </div>
         <div class="container">
-            <img src="assets/activities/apara-initiatives-2.jpg" loading="lazy" alt="Membership profile and activities: AIBotics" class="card-img-top img-fluid gallery-thumb" style="max-width: 1300px;" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/activities/apara-initiatives-2.jpg">
+            <img src="assets/activities/apara-initiatives-2.jpg" loading="lazy" alt="Membership profile and activities: AIBotics" class="card-img-top img-fluid gallery-thumb" role="button" tabindex="0" aria-haspopup="dialog" style="max-width: 1300px;" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/activities/apara-initiatives-2.jpg">
         </div>
     </section>
 
@@ -140,11 +142,11 @@
                 <!-- Card 1 -->
                 <div class="col">
                     <div class="card h-100 border-0 shadow-sm">
-                        <img src="assets/activities/thumbs/apara-initiatives-2.jpg" loading="lazy" alt="AIBotics" class="card-img-top img-fluid gallery-thumb"
+                        <img src="assets/activities/thumbs/apara-initiatives-2.jpg" loading="lazy" alt="AIBotics" class="card-img-top img-fluid gallery-thumb" role="button" tabindex="0" aria-haspopup="dialog"
                             data-bs-toggle="modal" data-bs-target="#lightboxModal"
                             data-img="assets/activities/apara-initiatives-2.jpg">
                         <div class="card-body">
-                            <h5 class="card-title">AIBotics</h5>
+                            <h3 class="h5 card-title">AIBotics</h3>
                         </div>
                     </div>
                 </div>
@@ -152,11 +154,11 @@
                 <!-- Card 2 -->
                 <div class="col">
                     <div class="card h-100 border-0 shadow-sm">
-                        <img src="assets/activities/thumbs/apara-initiatives-3.jpg" loading="lazy" alt="StraCom — ERAI" class="card-img-top img-fluid gallery-thumb"
+                        <img src="assets/activities/thumbs/apara-initiatives-3.jpg" loading="lazy" alt="StraCom — ERAI" class="card-img-top img-fluid gallery-thumb" role="button" tabindex="0" aria-haspopup="dialog"
                             data-bs-toggle="modal" data-bs-target="#lightboxModal"
                             data-img="assets/activities/apara-initiatives-3.jpg">
                         <div class="card-body">
-                            <h5 class="card-title">StraCom — ERAI</h5>
+                            <h3 class="h5 card-title">StraCom — ERAI</h3>
                         </div>
                     </div>
                 </div>
@@ -164,11 +166,11 @@
                 <!-- Card 3 -->
                 <div class="col">
                     <div class="card h-100 border-0 shadow-sm">
-                        <img src="assets/activities/thumbs/apara-initiatives-4.jpg" loading="lazy" alt="AIBotics Learning Communities" class="card-img-top img-fluid gallery-thumb"
+                        <img src="assets/activities/thumbs/apara-initiatives-4.jpg" loading="lazy" alt="AIBotics Learning Communities" class="card-img-top img-fluid gallery-thumb" role="button" tabindex="0" aria-haspopup="dialog"
                             data-bs-toggle="modal" data-bs-target="#lightboxModal"
                             data-img="assets/activities/apara-initiatives-4.jpg">
                         <div class="card-body">
-                            <h5 class="card-title">AIBotics Learning Communities (ALC)</h5>
+                            <h3 class="h5 card-title">AIBotics Learning Communities (ALC)</h3>
                         </div>
                     </div>
                 </div>
@@ -191,6 +193,13 @@
     <script>
         // Lightbox logic
         document.querySelectorAll('.gallery-thumb').forEach(img => {
+        // Let the keyboard open the picture too
+        img.addEventListener('keydown', event => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            img.click();
+          }
+        });
         img.addEventListener('click', () => {
             const fullImg = img.getAttribute('data-img');
             document.getElementById('lightboxImage').src = fullImg;
@@ -198,6 +207,8 @@
         });
         });
     </script>
+
+  </main>
 
         <!-- Footer container -->
     <div id="footer-container"></div>

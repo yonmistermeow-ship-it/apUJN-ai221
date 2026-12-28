@@ -38,6 +38,32 @@ body {
   font-family: "Roboto Flex", sans-serif;
 }
 
+/* Less space between menu items on laptops, so they stay on one line */
+.navbar-nav .btn {
+  white-space: nowrap;
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-nav .nav-item {
+    margin: 0 0.4rem;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .navbar-nav .nav-item {
+    margin: 0 1.2rem;
+  }
+}
+
+/* Current page inside the Partners menu */
+.dropdown-item.active {
+  color: #212529;
+  background-color: transparent;
+  text-decoration: underline;
+  text-decoration-color: #EC2024;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.35em;
+}
 
 .btn-custom-red {
   background-color: #E61B1F;
@@ -68,4 +94,10 @@ body {
   border-radius: 50%;
   background-color: #fff;
   opacity: 1;
+}
+
+/* Member cards: let long email addresses wrap on phones */
+.member-card {
+  width: 100%;
+  overflow-wrap: anywhere;
 }

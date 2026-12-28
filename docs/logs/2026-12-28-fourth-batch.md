@@ -40,3 +40,12 @@ Some early test runs failed because of mistakes in the tests, and some test brow
 
 - Real phones, Safari and Firefox, and a real screen reader.
 - Whether each email app opens correctly. That depends on the visitor's device.
+
+## Published
+
+Published on 2026-12-28 as commit 428b191. The deployment succeeded.
+
+- All 204 website files on the live site match the local files.
+- The page, picture, slide, pop-up and email link tests were repeated on the live site and passed at both sizes.
+- The phone test browser crashed once, on reaching Organizations after eight other pages. That page and the three after it then passed three times each in fresh browsers. The cause of the crash was not found.
+- C-11, C-12 and C-14 were removed from the improvements list.

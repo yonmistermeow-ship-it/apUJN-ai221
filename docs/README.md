@@ -36,7 +36,7 @@ Opening a page by double-clicking it will not show the menu or footer. Use the L
 2. Change the main heading, the top picture and the content.
 3. In the top part of the file, change the title, the description and the page address. The title and description each appear twice, and so does the address (`canonical` and `og:url`).
 4. Keep the `navbar-container` and `footer-container` lines and the scripts at the bottom.
-5. Add a link in [navbar.html](../navbar.html) or [footer.html](../footer.html).
+5. Add a link in [navbar.html](../navbar.html) or [footer.html](../footer.html). Partner pages go inside the "Partners" menu. Check that the menu still fits on one line at 992 pixels wide, because it is nearly full.
 6. Add the page to [sitemap.xml](../sitemap.xml).
 7. Give every picture a description in its `alt` text.
 8. Do not use `#` in file names. It breaks the link.
@@ -60,7 +60,7 @@ Large pictures make pages slow. Before adding one, shrink it to about:
 | Member logo | 720 pixels |
 | Small copy in a `thumbs` folder | 640 to 1300 pixels |
 
-Pictures that enlarge have a small copy in `thumbs` (`src`) and a full version (`data-img`). Add `loading="lazy"` to pictures lower down the page.
+Pictures that enlarge have a small copy in `thumbs` (`src`) and a full version (`data-img`). Copy an existing one, including `role="button"` and `tabindex="0"`, so it also works with a keyboard. Add `loading="lazy"` to pictures lower down the page.
 
 To get back a picture from before 28 December 2026: `git show "b6698b5:path/to/picture.jpg" > picture.jpg`, in Git Bash.
 
