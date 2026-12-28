@@ -1,0 +1,31 @@
+# Private notes: never commit these
+NEEDED-FROM-OWNER.md
+private/
+
+# Working files (not part of the website)
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.psd
+~$*
+
+# Passwords and keys
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+credentials*.json
+secrets*
+passwords*
+
+# Computer clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

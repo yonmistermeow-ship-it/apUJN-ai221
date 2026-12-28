@@ -1,0 +1,35 @@
+# Changelog
+
+Newest first. "Unreleased" means changed locally but not yet published.
+
+## Unreleased
+
+Nothing yet.
+
+## 2026-12-28
+
+- Added the `docs` folder: site guide, changelog, improvements list and first review log.
+- Added `.gitignore` to keep private notes, working files and password files out of the repository.
+- Publishing now copies only website files, so `docs`, `edits.pptx`, `test.html` and `.vscode` are left out (C-1).
+- The contact form now leads to the site's own thank-you page (C-2). Its topic menu is labelled "What is your enquiry about?" (C-8).
+- Homepage slides now fit the screen on phones and tablets. They look the same as before on desktop (C-5).
+- Restored the missing #SmartNationTogether logo on Agencies by renaming `apara-#snt.png` to `apara-snt.png` (C-6).
+- The About page is now headed "About Us" (C-7).
+- Corrected SGTech's website link (C-9).
+
+## 2026-08-10
+
+- Added the site icon (favicon) to every page.
+- Added homepage slides for Global Future Summit, ATxEnterprise, the Shanghai embodied robot conference and IBEW. Replaced the IRE Guangzhou picture.
+- Renamed homepage pictures by date or topic.
+
+## 2026-04-07
+
+- Updated the homepage slides: added the New Year 2026 message, Geo Connect Asia and IRE Guangzhou, and removed four older banners.
+- Corrected the slide order.
+
+## 2025-09-09
+
+- First version of the site, with automatic publishing to GitHub Pages.
+
+Entries before "Unreleased" were written on 2026-12-28 from the Git history.
