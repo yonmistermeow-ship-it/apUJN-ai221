@@ -6,6 +6,14 @@ Newest first. "Unreleased" means changed locally but not yet published.
 
 Nothing yet.
 
+## 2026-12-28, second update
+
+- Added "Join APARA" and "See our activities" buttons at the top of the homepage (C-18, first part).
+- Every page now uses the same font, Roboto Flex. Removed three unused fonts from the homepage (C-19).
+- Homepage slides now change every 7 seconds instead of 3. A "Pause motion" button stops the slides and the moving background, and both start paused for visitors whose device asks for reduced motion (C-25).
+- The menu now underlines the current page (C-26).
+- Added the Google Search Console verification file (C-32, first part).
+
 ## 2026-12-28
 
 - Added the `docs` folder: site guide, changelog, improvements list and first review log.

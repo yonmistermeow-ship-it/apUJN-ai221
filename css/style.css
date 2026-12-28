@@ -49,3 +49,11 @@ body {
   background-color: #C30000;
   color: white;
 }
+
+/* Current page in the menu */
+.navbar-nav .nav-link.active {
+  text-decoration: underline;
+  text-decoration-color: #EC2024;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.45em;
+}

@@ -32,3 +32,12 @@ It covered full pages at both sizes, an automated accessibility check (axe-core)
 - International Federation of Robotics, https://ifr.org/ : member list, newsroom, position papers, case studies
 
 Two others, automate.org and bara.org.uk, blocked the automated visit.
+
+## Published
+
+Published on 2026-12-28 as commit e07131a. The deployment succeeded.
+
+- All 187 website files on the live site match the local files. One icon gave a temporary 503 error at first and matched when checked again.
+- `docs`, `edits.pptx`, `test.html` and `.vscode` are no longer on the website.
+- The page, slide, form and picture pop-up tests were repeated on the live site and passed.
+- C-1, C-2 and C-5 to C-9 were removed from the improvements list. C-31 was added for the real form test.

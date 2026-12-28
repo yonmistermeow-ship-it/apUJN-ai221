@@ -3,7 +3,17 @@ document.addEventListener("DOMContentLoaded", () => {
   fetch("navbar.html")
     .then(res => res.text())
     .then(data => {
-      document.getElementById("navbar-container").innerHTML = data;
+      const navbar = document.getElementById("navbar-container");
+      navbar.innerHTML = data;
+
+      // Highlight the current page in the menu
+      const pageName = path => path.split("/").pop().replace(/\.html$/, "") || "index";
+      navbar.querySelectorAll(".nav-link").forEach(link => {
+        if (pageName(link.getAttribute("href")) === pageName(location.pathname)) {
+          link.classList.add("active");
+          link.setAttribute("aria-current", "page");
+        }
+      });
     });
 
   // Load footer

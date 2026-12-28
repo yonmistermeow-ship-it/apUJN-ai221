@@ -43,6 +43,16 @@ Opening a page by double-clicking it will not show the menu or footer. Use the L
 
 Each slide in [index.html](../index.html) has a picture block and a matching dot button. Add or remove both, and renumber the dots from 0. Name event pictures by date, such as `2026-09-02_event-name.jpeg`, so past events are easy to spot.
 
+To change how long each slide shows, edit `SLIDE_SECONDS` near the bottom of [index.html](../index.html).
+
+## Menu highlight
+
+[script/script.js](../script/script.js) underlines the current page in the menu by itself. A new page is underlined once it has a link in [navbar.html](../navbar.html).
+
+## Google Search Console
+
+`googlee7166ff0dcb6ce21.html` proves to Google who manages the site. Do not rename, edit or delete it, or access to Search Console will stop working.
+
 ## Keeping these records
 
 - [CHANGELOG.md](CHANGELOG.md): add each change under "Unreleased". When it is published, move it under that date.

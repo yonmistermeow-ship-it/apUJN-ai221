@@ -15,7 +15,7 @@
     href="https://fonts.googleapis.com/css2?family=Alumni+Sans+SC&family=Courier+Prime&family=Dancing+Script&family=Delius+Swash+Caps&family=Edu+QLD+Hand&family=Libertinus+Mono&family=Permanent+Marker&family=Playfair+Display&family=Roboto+Condensed&family=Sour+Gummy&family=UnifrakturMaguntia&display=swap"
     rel="stylesheet">
   <link
-    href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC&family=Noto+Sans+KR&family=Rubik&family=Heebo&family=Noto+Sans+Thai&family=Baloo+2&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC&family=Noto+Sans+KR&family=Noto+Sans+Thai&display=swap"
     rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap"
     rel="stylesheet">
@@ -30,8 +30,8 @@
     }
 
     .hero-section {
-      height: 55vh;
-      /* full viewport height */
+      min-height: 55vh;
+      padding: 2.5rem 0;
       position: relative;
       z-index: 1;
       color: white;
@@ -62,9 +62,19 @@
 
     #animated-word {
       display: inline-block;
+      /* Same height for every font, so the page does not jump */
+      height: 1.2em;
+      line-height: 1.2;
       transition: font-family 0.4s ease, transform 0.4s ease;
       white-space: nowrap;
       color: white;
+    }
+
+    /* On smaller screens, keep the headline on separate lines while the first word changes */
+    @media (max-width: 991.98px) {
+      .hero-section h1 {
+        flex-direction: column;
+      }
     }
 
     h1,
@@ -93,7 +103,8 @@
 
     .carousel-wrapper {
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
       padding: 3rem 1rem;
       background-color: #ffffff;
     }
@@ -135,12 +146,16 @@
         <span class="fw-bold" style="font-size: 3.7rem;">Human Potential</span>
       </h1>
       <h4>Leveraging AI and Robotics Technologies</h4>
+      <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
+        <a class="btn btn-lg btn-custom-red" href="https://forms.gle/VTt6gK3Tys9aGgAb7">Join APARA</a>
+        <a class="btn btn-lg btn-outline-light" href="activities.html">See our activities</a>
+      </div>
     </div>
   </section>
 
   <!-- Carousel Section -->
   <section class="carousel-wrapper">
-    <div id="featureCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+    <div id="featureCarousel" class="carousel slide">
       <!-- Dots (Indicators) -->
       <div class="carousel-indicators">
         <button type="button" data-bs-target="#featureCarousel" data-bs-slide-to="0" class="active" aria-current="true"
@@ -206,6 +221,11 @@
         <span class="visually-hidden">Next</span>
       </button>
     </div>
+
+    <!-- Stops or starts the slides and the moving background -->
+    <button type="button" id="motion-toggle" class="btn btn-sm btn-outline-dark mt-3" hidden>
+      <i class="fas fa-pause me-2" aria-hidden="true"></i><span>Pause motion</span>
+    </button>
   </section>
 
   <!-- Divider -->
@@ -479,7 +499,6 @@
       }
 
       resizeCanvas();
-      window.addEventListener('resize', resizeCanvas);
 
       const NODE_COUNT = 200;
       const SPEED = 0.3;
@@ -531,9 +550,7 @@
           if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
         }
 
-        requestAnimationFrame(draw);
       }
-      draw();
 
       const heroCanvas = document.getElementById('hero-canvas');
       const heroCtx = heroCanvas.getContext('2d');
@@ -543,7 +560,6 @@
         heroCanvas.height = heroCanvas.offsetHeight;
       }
       resizeHeroCanvas();
-      window.addEventListener('resize', resizeHeroCanvas);
 
       // Ring Node Config
       const RING_NODE_COUNT = 250;
@@ -606,9 +622,7 @@
           }
         }
 
-        requestAnimationFrame(drawHeroRing);
       }
-      drawHeroRing();
 
       const wordEl = document.getElementById('animated-word');
       const wrapperEl = document.getElementById('augmenting-wrapper');
@@ -644,19 +658,67 @@
         wordEl.innerText = word;
 
         if (index === styles.length - 1) {
-          clearInterval(fontInterval);
-
-          // Replace the animated span with a new static one
-          wrapperEl.innerHTML = `<span class="fw-bold" style="font-size: 3.7rem;">Augmenting </span>`;
+          finishWord();
           return;
         }
 
         index++;
       }
 
-      cycleFont(); // apply first font immediately
-      fontInterval = setInterval(cycleFont, 400);
+      // Stop changing the word and show it in the normal font
+      function finishWord() {
+        clearInterval(fontInterval);
+        wrapperEl.innerHTML = `<span class="fw-bold" style="font-size: 3.7rem;">Augmenting </span>`;
+      }
 
+      // Motion: starts by itself, unless the visitor's device asks for reduced motion
+      const SLIDE_SECONDS = 7;
+      const carouselEl = document.getElementById('featureCarousel');
+      const motionBtn = document.getElementById('motion-toggle');
+      let moving = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let frameId = null;
+      let carousel = null;
+
+      function drawFrame() {
+        draw();
+        drawHeroRing();
+        frameId = moving ? requestAnimationFrame(drawFrame) : null;
+      }
+
+      function resizeAll() {
+        resizeCanvas();
+        resizeHeroCanvas();
+        center = { centerX: heroCanvas.width / 2, centerY: heroCanvas.height / 2 };
+        if (frameId === null) drawFrame();
+      }
+
+      function setMotion(on) {
+        moving = on;
+        if (frameId === null) drawFrame();
+        if (!on) finishWord();
+
+        if (carousel) {
+          carousel.pause();
+          carousel.dispose();
+        }
+        carousel = new bootstrap.Carousel(carouselEl, {
+          interval: SLIDE_SECONDS * 1000,
+          ride: on ? 'carousel' : false
+        });
+
+        motionBtn.querySelector('i').className = `fas ${on ? 'fa-pause' : 'fa-play'} me-2`;
+        motionBtn.querySelector('span').textContent = on ? 'Pause motion' : 'Play motion';
+      }
+
+      if (moving) {
+        cycleFont(); // apply first font immediately
+        fontInterval = setInterval(cycleFont, 400);
+      }
+      setMotion(moving);
+      motionBtn.hidden = false;
+      motionBtn.addEventListener('click', () => setMotion(!moving));
+      window.addEventListener('resize', resizeAll);
+      document.fonts.ready.then(resizeAll);
 
     });
   </script>
