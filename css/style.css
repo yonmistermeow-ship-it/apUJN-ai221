@@ -40,7 +40,7 @@ body {
 
 
 .btn-custom-red {
-  background-color: #EC2024;
+  background-color: #E61B1F;
   color: white;
   border: none;
 }
@@ -56,4 +56,16 @@ body {
   text-decoration-color: #EC2024;
   text-decoration-thickness: 3px;
   text-underline-offset: 0.45em;
+}
+
+/* Close button on enlarged pictures: stays in the corner while scrolling */
+.lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  padding: 0.9rem;
+  border-radius: 50%;
+  background-color: #fff;
+  opacity: 1;
 }

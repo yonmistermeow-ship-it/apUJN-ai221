@@ -6,6 +6,15 @@ Newest first. "Unreleased" means changed locally but not yet published.
 
 Nothing yet.
 
+## 2026-12-28, fourth update
+
+- Pages load much less data. Pictures were shrunk, lower ones load only when needed, and articles on Network use small copies that open at full size (C-12).
+- Homepage slides, partner logos and articles have real descriptions. Decorative top pictures are now skipped by screen readers (C-14).
+- Enlarged pictures have a close button, the phone menu button and thank-you page icons have names, and red buttons are slightly darker for easier reading (C-14).
+- Email links open the visitor's own email app. The Membership email no longer says "2025" (C-11).
+
+To get an original picture back, use the version in commit `b6698b5`.
+
 ## 2026-12-28, third update
 
 - Each page now has its own title and description for search engines, and names its main address (C-13).

@@ -20,3 +20,12 @@ The publishing steps were run on a copy, and the result was opened in Chrome.
 
 - How WhatsApp, LinkedIn and Facebook show the preview. They can only read the published site.
 - Real phones, Safari and Firefox.
+
+## Published
+
+Published on 2026-12-28 as commit b6698b5. The deployment succeeded.
+
+- All 191 website files on the live site match the local files.
+- The page, share detail, sitemap and "page not found" tests were repeated on the live site and passed.
+- The homepage, preview picture and sitemap opened for requests labelled as WhatsApp, Facebook, LinkedIn and Google. How each app displays the preview has not been seen.
+- C-13 and C-29 were removed from the improvements list.

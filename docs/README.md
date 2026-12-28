@@ -49,6 +49,21 @@ Each slide in [index.html](../index.html) has a picture block and a matching dot
 
 To change how long each slide shows, edit `SLIDE_SECONDS` near the bottom of [index.html](../index.html).
 
+## Picture sizes
+
+Large pictures make pages slow. Before adding one, shrink it to about:
+
+| Use | Width |
+|---|---|
+| Top picture on a page | 2000 pixels |
+| Homepage slide | up to 2000 pixels |
+| Member logo | 720 pixels |
+| Small copy in a `thumbs` folder | 640 to 1300 pixels |
+
+Pictures that enlarge have a small copy in `thumbs` (`src`) and a full version (`data-img`). Add `loading="lazy"` to pictures lower down the page.
+
+To get back a picture from before 28 December 2026: `git show "b6698b5:path/to/picture.jpg" > picture.jpg`, in Git Bash.
+
 ## Menu highlight
 
 [script/script.js](../script/script.js) underlines the current page in the menu by itself. A new page is underlined once it has a link in [navbar.html](../navbar.html).
