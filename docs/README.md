@@ -21,6 +21,8 @@ This repository is public. Anyone can read these notes on GitHub once they are p
 | Wide pictures at the top of pages | `assets/hero_banners/` |
 | Partner logos | `assets/logos/` |
 | Member logos | `assets/corporate-members/` |
+| Picture shown when a link is shared | `assets/link-preview.png` (1200 x 630) |
+| "Page not found" page | [404.html](../404.html) |
 
 The site also relies on outside services: Bootstrap and Font Awesome (layout and icons), Google Fonts, FormSubmit (contact form) and Google Forms ("Join Us!").
 
@@ -31,13 +33,15 @@ Opening a page by double-clicking it will not show the menu or footer. Use the L
 ## Adding a page
 
 1. Copy a simple page such as [roadmap.html](../roadmap.html) and give it a short lowercase name with hyphens, for example `annual-report.html`.
-2. Change the `<title>`, the main heading, the top picture and the content.
-3. Keep the `navbar-container` and `footer-container` lines and the scripts at the bottom.
-4. Add a link in [navbar.html](../navbar.html) or [footer.html](../footer.html).
-5. Give every picture a description in its `alt` text.
-6. Do not use `#` in file names. It breaks the link.
-7. Check the page at phone and desktop sizes.
-8. Record it in [CHANGELOG.md](CHANGELOG.md).
+2. Change the main heading, the top picture and the content.
+3. In the top part of the file, change the title, the description and the page address. The title and description each appear twice, and so does the address (`canonical` and `og:url`).
+4. Keep the `navbar-container` and `footer-container` lines and the scripts at the bottom.
+5. Add a link in [navbar.html](../navbar.html) or [footer.html](../footer.html).
+6. Add the page to [sitemap.xml](../sitemap.xml).
+7. Give every picture a description in its `alt` text.
+8. Do not use `#` in file names. It breaks the link.
+9. Check the page at phone and desktop sizes.
+10. Record it in [CHANGELOG.md](CHANGELOG.md).
 
 ## Changing the homepage slides
 

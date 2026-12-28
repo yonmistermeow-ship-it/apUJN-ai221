@@ -22,3 +22,11 @@ The publishing steps were run on a copy, and the result was opened in Chrome.
 
 - White text on the red buttons, including the new one, is slightly too faint (C-14).
 - Agencies, Organizations and Corporate Members are not in the menu, so nothing is underlined there (C-23).
+
+## Published
+
+Published on 2026-12-28 as commit 74a7823, with the Google Search Console file. The deployment succeeded.
+
+- All 188 website files on the live site match the local files.
+- The page, slide, menu, font and picture pop-up tests were repeated on the live site and passed.
+- C-19, C-25 and C-26 were removed from the improvements list.

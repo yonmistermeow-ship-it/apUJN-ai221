@@ -6,6 +6,13 @@ Newest first. "Unreleased" means changed locally but not yet published.
 
 Nothing yet.
 
+## 2026-12-28, third update
+
+- Each page now has its own title and description for search engines, and names its main address (C-13).
+- Shared links now show a title, description and preview picture (C-13).
+- Added `sitemap.xml`, listing the 10 public pages (C-13). The thank-you page is kept out of search results.
+- Added an APARA "page not found" page, `404.html` (C-29).
+
 ## 2026-12-28, second update
 
 - Added "Join APARA" and "See our activities" buttons at the top of the homepage (C-18, first part).
